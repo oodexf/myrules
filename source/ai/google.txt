@@ -1,0 +1,27 @@
+## Google Gemini / AI Studio / NotebookLM / Labs
+gemini.google.com
+gemini.google
+bard.google.com
+aistudio.google.com
+ai.google.dev
+makersuite.google.com
+generativeai.google
+notebooklm.google
+notebooklm.google.com
+labs.google
+jules.google
+jules.google.com
+antigravity.google
+deepmind.com
+deepmind.google
+full:generativelanguage.googleapis.com
+full:alkalimakersuite-pa.clients6.google.com
+full:webchannel-alkalimakersuite-pa.clients6.google.com
+full:proactivebackend-pa.googleapis.com
+full:geller-pa.googleapis.com
+full:robinfrontend-pa.googleapis.com
+full:geminiweb-pa.clients6.google.com
+full:notebooklm-pa.googleapis.com
+full:aisandbox-pa.googleapis.com
+full:cloudcode-pa.googleapis.com
+full:cloudaicompanion.googleapis.com

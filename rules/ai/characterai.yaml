@@ -1,0 +1,4 @@
+# ai/characterai，由 scripts/build.py 自动生成，请勿手改。DOMAIN: 0  DOMAIN-SUFFIX: 2
+payload:
+  - DOMAIN-SUFFIX,character.ai
+  - DOMAIN-SUFFIX,characterai.io

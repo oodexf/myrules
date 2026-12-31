@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "sydney.bing.com",
+        "copilot-proxy.githubusercontent.com",
+        "copilot-telemetry.githubusercontent.com",
+        "copilot-telemetry-service.githubusercontent.com",
+        "copilotprodattachments.blob.core.windows.net"
+      ],
+      "domain_suffix": [
+        "copilot.microsoft.com",
+        "copilot.cloud.microsoft",
+        "copilot.com",
+        "githubcopilot.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# ai/microsoft，由 scripts/build.py 自动生成，请勿手改。DOMAIN: 5  DOMAIN-SUFFIX: 4
+DOMAIN,sydney.bing.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-telemetry.githubusercontent.com
+DOMAIN,copilot-telemetry-service.githubusercontent.com
+DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.com
+DOMAIN-SUFFIX,githubcopilot.com
