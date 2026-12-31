@@ -1,3 +1,4 @@
+upstream:huggingface
 ## Hugging Face
 huggingface.co
 hf.co

@@ -26,7 +26,11 @@
         "chatgpt.livekit.cloud",
         "host.livekit.cloud",
         "turn.livekit.cloud",
-        "openai.com.cdn.cloudflare.net"
+        "openai.com.cdn.cloudflare.net",
+        "chatgpt.site",
+        "crixet.com",
+        "openaifoundation.org",
+        "openaimerge.com"
       ]
     }
   ]

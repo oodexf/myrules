@@ -1,3 +1,4 @@
+upstream:github-copilot
 ## Microsoft Copilot
 copilot.microsoft.com
 copilot.cloud.microsoft
