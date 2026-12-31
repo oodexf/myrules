@@ -1,5 +1,6 @@
-# ai/windsurf，由 scripts/build.py 自动生成，请勿手改。DOMAIN: 0  DOMAIN-SUFFIX: 3
+# ai/windsurf，由 scripts/build.py 自动生成，请勿手改。DOMAIN: 0  DOMAIN-SUFFIX: 4
 payload:
   - DOMAIN-SUFFIX,windsurf.com
   - DOMAIN-SUFFIX,codeium.com
   - DOMAIN-SUFFIX,codeiumdata.com
+  - DOMAIN-SUFFIX,windsurf.build

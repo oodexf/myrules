@@ -5,7 +5,9 @@
       "domain_suffix": [
         "x.ai",
         "grok.com",
-        "grok.x.com"
+        "grok.x.com",
+        "grokbot.com",
+        "grokipedia.com"
       ]
     }
   ]

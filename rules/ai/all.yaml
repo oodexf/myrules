@@ -1,6 +1,7 @@
-# ai 全部合并，由 scripts/build.py 自动生成，请勿手改。DOMAIN: 28  DOMAIN-SUFFIX: 74
+# ai 全部合并，由 scripts/build.py 自动生成，请勿手改。DOMAIN: 52  DOMAIN-SUFFIX: 114
 payload:
   - DOMAIN,o1158394.ingest.us.sentry.io
+  - DOMAIN,servd-anthropic-website.b-cdn.net
   - DOMAIN,generativelanguage.googleapis.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
@@ -12,11 +13,34 @@ payload:
   - DOMAIN,aisandbox-pa.googleapis.com
   - DOMAIN,cloudcode-pa.googleapis.com
   - DOMAIN,cloudaicompanion.googleapis.com
+  - DOMAIN,alkalicore-pa.clients.google.com
+  - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,alkalimakersuite-pa.clients.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+  - DOMAIN,geminiweb-pa.clients.google.com
+  - DOMAIN,appsgenaiserver-pa.clients.google.com
+  - DOMAIN,appsgenaiserver-pa.clients6.google.com
+  - DOMAIN,appsgenaiserver-pa.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+  - DOMAIN,aicode.clients.google.com
+  - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,aida.googleapis.com
+  - DOMAIN,antigravity-pa.googleapis.com
+  - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,antigravity.static.usercontent.goog
+  - DOMAIN,labstailwind.pa.googleapis.com
+  - DOMAIN,notebooklm.googleapis.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,sydney.bing.com
   - DOMAIN,copilot-proxy.githubusercontent.com
   - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,copilot-telemetry-service.githubusercontent.com
   - DOMAIN,copilotprodattachments.blob.core.windows.net
+  - DOMAIN,copilot-workspace.githubnext.com
+  - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
   - DOMAIN,openai-api.arkoselabs.com
   - DOMAIN,openaiapi-site.azureedge.net
   - DOMAIN,openaiassets.blob.core.windows.net
@@ -36,6 +60,16 @@ payload:
   - DOMAIN-SUFFIX,claudemcpclient.com
   - DOMAIN-SUFFIX,claudemcpcontent.com
   - DOMAIN-SUFFIX,claude.site
+  - DOMAIN-SUFFIX,ant.dev
+  - DOMAIN-SUFFIX,anthropic.team
+  - DOMAIN-SUFFIX,antspace.dev
+  - DOMAIN-SUFFIX,chatbotclaude.com
+  - DOMAIN-SUFFIX,claude.app
+  - DOMAIN-SUFFIX,claude.dev
+  - DOMAIN-SUFFIX,claude.new
+  - DOMAIN-SUFFIX,claudeacademy.com
+  - DOMAIN-SUFFIX,claudepages.dev
+  - DOMAIN-SUFFIX,claudestudio.com
   - DOMAIN-SUFFIX,character.ai
   - DOMAIN-SUFFIX,characterai.io
   - DOMAIN-SUFFIX,cohere.com
@@ -44,8 +78,10 @@ payload:
   - DOMAIN-SUFFIX,cursor.sh
   - DOMAIN-SUFFIX,cursorapi.com
   - DOMAIN-SUFFIX,cursor-cdn.com
+  - DOMAIN-SUFFIX,cursorvm.com
   - DOMAIN-SUFFIX,elevenlabs.io
   - DOMAIN-SUFFIX,elevenlabs.com
+  - DOMAIN-SUFFIX,elevenlabsusercontent.com
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,bard.google.com
@@ -61,6 +97,23 @@ payload:
   - DOMAIN-SUFFIX,antigravity.google
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
+  - DOMAIN-SUFFIX,gemma.ai
+  - DOMAIN-SUFFIX,ai.dev
+  - DOMAIN-SUFFIX,ai.studio
+  - DOMAIN-SUFFIX,gemini.gstatic.com
+  - DOMAIN-SUFFIX,g.ai
+  - DOMAIN-SUFFIX,google.ai
+  - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - DOMAIN-SUFFIX,antigravity.google.com
+  - DOMAIN-SUFFIX,notebook.google
+  - DOMAIN-SUFFIX,notebook.google.com
+  - DOMAIN-SUFFIX,flow.google
+  - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,labs.google.com
+  - DOMAIN-SUFFIX,opal.google
+  - DOMAIN-SUFFIX,opal.google.com
+  - DOMAIN-SUFFIX,stitch.google.com
+  - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,huggingface.co
   - DOMAIN-SUFFIX,hf.co
@@ -69,6 +122,10 @@ payload:
   - DOMAIN-SUFFIX,ai.meta.com
   - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,aidemos.meta.com
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,copilot.microsoft.com
   - DOMAIN-SUFFIX,copilot.cloud.microsoft
   - DOMAIN-SUFFIX,copilot.com
@@ -88,6 +145,10 @@ payload:
   - DOMAIN-SUFFIX,host.livekit.cloud
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
+  - DOMAIN-SUFFIX,chatgpt.site
+  - DOMAIN-SUFFIX,crixet.com
+  - DOMAIN-SUFFIX,openaifoundation.org
+  - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openrouter.ai
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,perplexity.com
@@ -99,6 +160,9 @@ payload:
   - DOMAIN-SUFFIX,windsurf.com
   - DOMAIN-SUFFIX,codeium.com
   - DOMAIN-SUFFIX,codeiumdata.com
+  - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,grok.x.com
+  - DOMAIN-SUFFIX,grokbot.com
+  - DOMAIN-SUFFIX,grokipedia.com

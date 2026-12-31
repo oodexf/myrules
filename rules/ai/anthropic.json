@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain": [
-        "o1158394.ingest.us.sentry.io"
+        "o1158394.ingest.us.sentry.io",
+        "servd-anthropic-website.b-cdn.net"
       ],
       "domain_suffix": [
         "anthropic.com",
@@ -13,7 +14,17 @@
         "claudeusercontent.com",
         "claudemcpclient.com",
         "claudemcpcontent.com",
-        "claude.site"
+        "claude.site",
+        "ant.dev",
+        "anthropic.team",
+        "antspace.dev",
+        "chatbotclaude.com",
+        "claude.app",
+        "claude.dev",
+        "claude.new",
+        "claudeacademy.com",
+        "claudepages.dev",
+        "claudestudio.com"
       ]
     }
   ]

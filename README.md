@@ -39,6 +39,14 @@
 
 `rules/` 下的文件都是脚本生成的，不要手改。
 
+## 社区规则兜底
+
+源文件里写 `upstream:<类别>`，构建时会合并 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) 里 `data/<类别>` 的域名，补上你没写到的。你自己写的条目优先，社区条目只补漏。
+
+社区条目里这些会被丢掉：落在 `source/exclude.txt` 里的域名（stripe、sentry 这类很多网站共用的服务）、带 `@ads` 标记的跟踪上报域名、`keyword:` 和 `regexp:` 条目。
+
+GitHub Actions 每周一自动跑一次构建，社区规则有更新就自动提交到 `rules/`。改了 `source/` 推到 main 也会自动重新生成。
+
 ## 用法示例
 
 Mihomo：

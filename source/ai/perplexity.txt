@@ -1,3 +1,4 @@
+upstream:perplexity
 ## Perplexity
 perplexity.ai
 perplexity.com

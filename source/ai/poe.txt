@@ -1,3 +1,4 @@
+upstream:poe
 ## Poe
 poe.com
 poecdn.net

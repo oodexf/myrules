@@ -1,0 +1,20 @@
+# 社区规则（upstream）里要剔除的域名：这里的域名及其子域不会从社区规则合并进来。
+# 只作用于社区规则，你自己在 source/ 里写的条目不受影响。
+# 这些是很多网站共用的第三方服务，走 AI 节点会把无关流量也带过去。
+sentry.io
+datadoghq.com
+stripe.com
+intercom.io
+intercomcdn.com
+auth0.com
+algolia.net
+statsig.com
+statsigapi.net
+featuregates.org
+launchdarkly.com
+segment.io
+qualtrics.com
+cloudflareinsights.com
+challenges.cloudflare.com
+arkoselabs.com
+bing.com

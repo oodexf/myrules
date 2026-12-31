@@ -1,3 +1,4 @@
+upstream:cursor
 ## Cursor
 cursor.com
 cursor.sh

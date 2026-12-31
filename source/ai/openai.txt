@@ -1,3 +1,4 @@
+upstream:openai
 ## OpenAI / ChatGPT / Sora
 openai.com
 chatgpt.com

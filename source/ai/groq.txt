@@ -1,2 +1,3 @@
+upstream:groq
 ## Groq
 groq.com
