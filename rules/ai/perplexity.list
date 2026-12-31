@@ -1,0 +1,6 @@
+# ai/perplexity，由 scripts/build.py 自动生成，请勿手改。DOMAIN: 2  DOMAIN-SUFFIX: 3
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai

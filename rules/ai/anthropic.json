@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "o1158394.ingest.us.sentry.io"
+      ],
+      "domain_suffix": [
+        "anthropic.com",
+        "claude.ai",
+        "claude.com",
+        "clau.de",
+        "claudeusercontent.com",
+        "claudemcpclient.com",
+        "claudemcpcontent.com",
+        "claude.site"
+      ]
+    }
+  ]
+}

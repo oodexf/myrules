@@ -1,0 +1,6 @@
+# ai/meta，由 scripts/build.py 自动生成，请勿手改。DOMAIN: 0  DOMAIN-SUFFIX: 4
+payload:
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,ai.meta.com
+  - DOMAIN-SUFFIX,llama.com
+  - DOMAIN-SUFFIX,metaaiusercontent.com

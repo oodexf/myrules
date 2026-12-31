@@ -1,0 +1,11 @@
+## Microsoft Copilot
+copilot.microsoft.com
+copilot.cloud.microsoft
+copilot.com
+full:sydney.bing.com
+## GitHub Copilot
+githubcopilot.com
+full:copilot-proxy.githubusercontent.com
+full:copilot-telemetry.githubusercontent.com
+full:copilot-telemetry-service.githubusercontent.com
+full:copilotprodattachments.blob.core.windows.net

@@ -1,0 +1,11 @@
+# ai/anthropic，由 scripts/build.py 自动生成，请勿手改。DOMAIN: 1  DOMAIN-SUFFIX: 8
+payload:
+  - DOMAIN,o1158394.ingest.us.sentry.io
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,claudemcpclient.com
+  - DOMAIN-SUFFIX,claudemcpcontent.com
+  - DOMAIN-SUFFIX,claude.site
